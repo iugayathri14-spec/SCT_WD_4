@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Professional Task Manager</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+  <div class="header">
+    <h1>Task Manager</h1>
+    <div class="subtitle">Organize and track your tasks efficiently</div>
+  </div>
+
+  <div class="card">
+    <div class="add-task-form">
+      <div class="input-group">
+        <label>Task Name</label>
+        <input type="text" id="taskInput" placeholder="Enter task description" />
+      </div>
+      <div class="input-group">
+        <label>Category</label>
+        <select id="categoryInput">
+          <option value="Study">Study</option>
+          <option value="Playing">Playing</option>
+          <option value="Exercise">Exercise</option>
+          <option value="Sleeping">Sleeping</option>
+          <option value="Other">Other</option>
+        </select>
+      </div>
+      <div class="input-group">
+        <label>Date</label>
+        <input type="date" id="dateInput" />
+      </div>
+      <div class="input-group">
+        <label>Time</label>
+        <input type="time" id="timeInput" />
+      </div>
+    </div>
+    <button class="btn btn-add" id="addTaskBtn">Add Task</button>
+  </div>
+
+  <div class="card">
+    <div class="stats">
+      <div class="stat-box">
+        <div class="stat-num" id="totalTasks">0</div>
+        <div class="stat-label">Total Tasks</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-num" id="pendingTasks">0</div>
+        <div class="stat-label">Pending</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-num" id="completedTasks">0</div>
+        <div class="stat-label">Completed</div>
+      </div>
+    </div>
+
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">All Tasks</button>
+      <button class="filter-btn" data-filter="pending">Pending</button>
+      <button class="filter-btn" data-filter="completed">Completed</button>
+      <button class="filter-btn" data-filter="Study">Study</button>
+      <button class="filter-btn" data-filter="Exercise">Exercise</button>
+      <button class="filter-btn" data-filter="Playing">Playing</button>
+      <button class="filter-btn" data-filter="Sleeping">Sleeping</button>
+    </div>
+
+    <div id="taskList" class="task-list"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
